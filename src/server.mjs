@@ -150,6 +150,6 @@ createServer(async (request, response) => {
     console.error(error)
     return send(response, 500, { error: 'Something went wrong.' })
   }
-}).listen(Number(process.env.PORT || 3000), '127.0.0.1', function () {
+}).listen(Number(process.env.PORT || 3000), '0.0.0.0', function () {
   console.log('Club Event Planner at http://127.0.0.1:' + this.address().port)
 })
